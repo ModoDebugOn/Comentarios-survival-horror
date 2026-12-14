@@ -1,0 +1,6 @@
+{
+    "name": "Comments.Presentation",
+    "rootNamespace": "Comments.Presentation",
+    "references": ["UnityEngine.UI"],
+    "autoReferenced": true
+}

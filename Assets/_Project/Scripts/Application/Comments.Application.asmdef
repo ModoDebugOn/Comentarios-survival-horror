@@ -1,0 +1,7 @@
+{
+    "name": "Comments.Application",
+    "rootNamespace": "Comments.Application",
+    "references": ["Comments.Domain"],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

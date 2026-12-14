@@ -1,0 +1,7 @@
+{
+    "name": "Comments.Editor",
+    "rootNamespace": "Comments.Editor",
+    "references": ["Comments.Application", "Comments.Infrastructure", "Comments.Presentation", "UnityEngine.UI"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

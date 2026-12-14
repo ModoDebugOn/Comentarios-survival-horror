@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c101186a9b2c5742ba7ee8796a4384f, type: 3}
+  m_Name: Hallway
+  m_EditorClassIdentifier: Comments.Infrastructure::Comments.Infrastructure.NoteContent
+  Text: "Si mal no recuerdo, los survival horror cl\xE1sicos como Resident Evil o Silent Hill, tambi\xE9n giraban la cabeza en direcci\xF3n a un objeto o punto de inter\xE9s, al poder mezclarse con el fondo mucho m\xE1s f\xE1cilmente y perderse en \xE9l"
+  Signature: '@bandoneon_ar'

@@ -1,0 +1,6 @@
+{
+    "name": "Comments.Infrastructure",
+    "rootNamespace": "Comments.Infrastructure",
+    "references": ["Comments.Application", "Comments.Presentation", "Unity.InputSystem"],
+    "autoReferenced": true
+}
